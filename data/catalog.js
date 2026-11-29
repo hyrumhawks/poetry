@@ -16,6 +16,7 @@ SITE_DATA.catalog = {
           { id: "praise-of-john", title: "The Praise of John the Revelator", note: "Nine hymns", route: "poem/praise-of-john" },
           { id: "beatitudes-vs-consequences", title: "Beatitudes vs Consequences in the Apocalypse of John the Revelator", note: "Seven paired stanzas", route: "poem/beatitudes-vs-consequences" },
           { id: "o-my-redeemer", title: "O My Redeemer", note: "A new hymn · tune: Sweet Hour of Prayer", route: "poem/o-my-redeemer" },
+          { id: "christ-the-king", title: "Christ the King", note: "A new hymn · tune: I Know That My Redeemer Lives", route: "poem/christ-the-king" },
           { id: "worthy-the-lamb", title: "Worthy the Lamb", note: "A new hymn · tune: Praise to the Lord, the Almighty", route: "poem/worthy-the-lamb" },
           { title: "And the rest…", status: "soon" }
         ]},

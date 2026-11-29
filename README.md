@@ -17,5 +17,5 @@ A static website (HTML, CSS, JavaScript). No build step is needed to view it: op
 ## Where things came from
 - Praise of John: `Hymns\Praise\Revelation_Hymns_of_Praise.docx`
 - Beatitudes vs Consequences: `Hymns\Beatitudes vs Consequences in the Apocalypse of John the Revelator.docx`
-- Worthy the Lamb: Claude Doc "Worthy the Lamb (Praise to the Lord meter)"; sheet music in `assets/music/`, built by `~/gospel/revelation-hymns/worthy-the-lamb/` (poem pages show a `downloads` list as "Sheet music" links).
+- Worthy the Lamb: Claude Doc "Worthy the Lamb (Praise to the Lord meter)". Text only; Nathan wants no sheet music or PDFs on the site. (`js/app.js` still supports a `downloads` list, unused.)
 - Chiasm text: `chi\chiasm.json`; 18:2 (AH′), 20:4 (T.1′) and 20:2–3 (T.2′) filled from the KJV in `Reference Library\JSON\Scriptures\new-testament.json`.
