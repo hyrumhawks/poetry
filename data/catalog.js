@@ -16,7 +16,7 @@ SITE_DATA.catalog = {
           { id: "praise-of-john", title: "The Praise of John the Revelator", note: "Nine hymns", route: "poem/praise-of-john" },
           { id: "beatitudes-vs-consequences", title: "Beatitudes vs Consequences in the Apocalypse of John the Revelator", note: "Seven paired stanzas", route: "poem/beatitudes-vs-consequences" },
           { id: "o-my-redeemer", title: "O My Redeemer", note: "A new hymn · tune: Sweet Hour of Prayer", route: "poem/o-my-redeemer" },
-          { id: "christ-the-king", title: "Christ the King", note: "A new hymn · tune: I Know That My Redeemer Lives", route: "poem/christ-the-king" },
+          { id: "worthy-the-lamb", title: "Worthy the Lamb", note: "A new hymn · tune: Praise to the Lord, the Almighty", route: "poem/worthy-the-lamb" },
           { title: "And the rest…", status: "soon" }
         ]},
         { title: "Speculative", items: [
@@ -36,7 +36,7 @@ SITE_DATA.catalog = {
           { id: "chiasm70", title: "The 70-Fold Chiasm", note: "70 mirrored pairs around 12:11", route: "chiasm" },
           { id: "rev-7-13-14", title: "Dedicated to the Lamb", note: "Revelation 7:13–14", route: "poem/rev-7-13-14" },
           { id: "seven-churches", title: "The Seven Churches", note: "Revelation 2–3 · a triple chiasm", route: "poem/seven-churches" },
-          { title: "The Septet of Septets", status: "soon" }
+          { id: "septets", title: "The Septet of Septets", note: "Revelation's fractal sevens · seven sevens, opened one by one", route: "septets" }
         ]},
         { title: "Parallelism", items: [ { id: "lamb-overcomes-dragon", title: "The Lamb Overcomes the Dragon", note: "JST Revelation 12:6–11 and Revelation 20:1–6", route: "poem/lamb-overcomes-dragon" }, { id: "cast-down-vs-enthroned", title: "Cast Down vs Enthroned", note: "Revelation 20:1–15", route: "poem/cast-down-vs-enthroned" } ] },
         { title: "The Rest", items: [ { id: "new-jerusalem-wendland", title: "Seven Revelations Concerning the New Jerusalem", note: "Revelation 21:1–22:5 · compiled by Ernst R. Wendland", route: "poem/new-jerusalem-wendland" } ] }

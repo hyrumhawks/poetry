@@ -278,3 +278,76 @@ body.theme-tan .foot-mark{filter:invert(1) sepia(1) brightness(.45);opacity:.6}
 /* a quiet door in the center of the title's A */
 .cap-a{position:relative;display:inline-block}
 .cap-a-link{position:absolute;left:32%;top:42%;width:36%;height:28%;cursor:default}
+
+/* ---------- Septet of Septets viewer (js/fractal.js) ----------
+   Gemstone accents from Rev 21:19-20, as in the Walking to the Center deck. */
+.fx{--fx-ink:#c9c7c1;--fx-gold:#d8b25c;--fx-hi:#ffa94d;--fx-seal:#c4573f;--fx-brass:#d98b3a;--fx-sapphire:#7593e2;
+  --fx-amethyst:#a985d4;--fx-sardius:#d06f86;--fx-jasper:#5fae8b}
+.fx .lede{margin:10px 0 6px}
+.fx-tools{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:18px}
+.fx-row{position:relative;margin:0}
+.fx-fan{display:none;width:100%;height:34px}
+.fx-row.open + .fx-row.open > .fx-fan{display:block}
+.fx-head{display:flex;align-items:center;gap:10px;width:100%;text-align:left;margin:6px 0 0;padding:10px 14px;border-radius:5px;
+  border:1px solid var(--line);border-left:4px solid var(--c);background:rgba(20,23,29,.7);color:var(--ink);font:500 15px var(--caps);letter-spacing:.06em}
+.fx-head:hover{border-color:var(--c);color:var(--ink)}
+.fx-head .tw{color:var(--c);transition:transform .2s;display:inline-block;width:1em}
+.fx-row.open > .fx-head .tw,.fx-ext.open > .fx-head .tw{transform:rotate(90deg)}
+.fx-row.open + .fx-row.open > .fx-head{margin-top:0}
+.fx-body{display:none}
+.fx-row.open > .fx-body{display:block}
+.fx-boxes{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:5px}
+.fx-box{position:relative;display:flex;flex-direction:column;gap:6px;text-align:left;min-height:96px;padding:10px 10px 28px;border-radius:4px;
+  background:rgba(13,16,21,.85);border:1px solid var(--line);border-top:3px solid var(--c);color:var(--ink2);
+  font:400 15px/1.35 var(--serif);letter-spacing:0;text-transform:none}
+.fx-box b{font:600 13px var(--caps);letter-spacing:.08em;color:var(--c)}
+.fx-box i{position:absolute;left:10px;bottom:6px;font:400 12px var(--caps);font-style:normal;letter-spacing:.05em;color:var(--dim)}
+.fx-box em{position:absolute;right:8px;bottom:4px;font-style:normal;color:var(--oc);font-size:16px}
+.fx-box .two{border-top:1px dashed var(--line);padding-top:6px}
+.fx-box:hover{border-color:var(--c);color:var(--ink);background:rgba(20,23,29,.95)}
+.fx-box.sel{border-color:var(--hi);box-shadow:0 0 0 1px var(--hi) inset;color:var(--ink)}
+.fx-box.opener{background:linear-gradient(to bottom,rgba(13,16,21,.85) 60%,color-mix(in srgb,var(--oc) 14%,transparent))}
+#fx-septets .fx-box{min-height:70px;justify-content:center}
+#fx-septets .fx-box b{font-size:14px}
+.fx-loop{text-align:center;margin:16px 0 0}
+.fx-back{font-size:13px;color:var(--dim)}
+.fx-ext{margin-top:40px}
+.fx-ext-body{display:none;padding:4px 0 0}
+.fx-ext.open .fx-ext-body{display:block}
+.fx-ext .fx-head{border-left-color:var(--earth)} .fx-ext .fx-head .tw{color:var(--earth)}
+.fx-sub{font:500 14px var(--caps);letter-spacing:.14em;text-transform:uppercase;color:var(--c,var(--earth));margin:24px 0 4px}
+.fx-link{margin:16px 0 0;font:500 15px var(--caps);letter-spacing:.06em}
+.fx-other{margin:6px 0 0;padding-left:20px;color:var(--ink2);font-size:18px}
+#fx-beatitudes .fx-box span{font-size:14px}
+/* detail panel: side drawer on a wide screen, bottom sheet on a phone */
+.fx-scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20}
+.fx-panel{position:fixed;top:0;right:0;bottom:0;width:min(460px,100%);z-index:21;overflow-y:auto;background:#0c0f14;
+  border-left:3px solid var(--c);padding:18px 24px 26px;box-shadow:-12px 0 40px rgba(0,0,0,.6)}
+.fx-scrim[hidden],.fx-panel[hidden]{display:none}
+.fx-ph{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.fx-ph .eyebrow{color:var(--c);margin:6px 0 0}
+.fx-x{font-size:22px;line-height:1;padding:4px 11px}
+.fx-panel h2{margin:6px 0 8px;font-size:30px}
+.fx-own{font-size:20px;color:var(--ink);margin:0 0 14px}
+.fx-pair{font:500 13px var(--caps);letter-spacing:.2em;text-transform:uppercase;color:var(--c);margin:20px 0 6px}
+.fx-scr{border-left:2px solid var(--line);padding-left:14px;margin:8px 0}
+.fx-scr p{margin:0 0 8px;font-size:18px;line-height:1.5;color:var(--ink2)}
+.fx-scr .fx-ref{font:500 13px var(--caps);letter-spacing:.1em;color:var(--dim);margin-bottom:6px}
+.fx-scr sup{font:500 11px var(--caps);color:var(--c);margin-right:4px}
+.fx-center{font-style:italic;color:var(--dim)}
+.fx-list{padding-left:22px;margin:0} .fx-list li{margin:0 0 8px;font-size:17px}
+.fx-list a{color:var(--ink2)} .fx-list a:hover{color:var(--hi)} .fx-list b{font:600 13px var(--caps);color:var(--c)} .fx-list i{font:12px var(--caps);font-style:normal;color:var(--dim)}
+.fx-next{margin:18px 0 0} .fx-next button{border-color:var(--c);color:var(--ink)}
+.fx-nav{display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding-top:14px;border-top:1px solid var(--line);
+  font:400 14px var(--caps);color:var(--dim)}
+body.fx-locked{overflow:hidden}
+@media (max-width:860px){
+  .fx-boxes{grid-template-columns:1fr;gap:4px}
+  .fx-box{min-height:0;padding:9px 12px 9px;display:grid;grid-template-columns:7.5em 1fr;gap:2px 10px}
+  .fx-box b{grid-row:1/3}
+  .fx-box i{position:static}
+  .fx-box em{bottom:auto;top:8px}
+  #fx-septets .fx-box{min-height:0;display:block}
+  .fx-fan{height:18px}
+  .fx-panel{top:auto;left:0;width:100%;max-height:82vh;border-left:0;border-top:3px solid var(--c);border-radius:12px 12px 0 0;padding:14px 18px 22px}
+}

@@ -81,7 +81,7 @@ function poem(id){
   } else if(P.kind==="structure"){
     app.innerHTML = `<article class="poem">${head}
       <div class="struct">${P.lines.map(l=>l[0]==="#"?`<h3 class="sh">${esc(l[2])}</h3>`:`<p class="sl" style="--i:${l[1]}"><span class="sk">${esc(l[0])}</span>${esc(l[2])}</p>`).join("")}</div>
-      ${P.ref?`<p class="sref">${esc(P.ref)}</p>`:""}${P.afterword?`<p class="afterword">${esc(P.afterword)}</p>`:""}${sourceHTML(P)}</article>`;
+      ${P.ref?`<p class="sref">${esc(P.ref)}</p>`:""}${P.afterword?`<p class="afterword">${esc(P.afterword)}</p>`:""}${downloadsHTML(P)}${sourceHTML(P)}</article>`;
   } else if(P.kind==="parallel"){
     const n = Math.max(P.left[1].length, P.right[1].length);
     let rows = "";
@@ -111,6 +111,10 @@ function poem(id){
   wireJumps();
 }
 
+function downloadsHTML(P){
+  if(!P.downloads) return "";
+  return `<p class="afterword">Sheet music: ${P.downloads.map(d=>`<a href="${esc(d[1])}" download>${esc(d[0])}</a>`).join(" · ")}</p>`;
+}
 function sourceHTML(P){
   if(!P.source) return "";
   return `<aside class="srcnote" id="src"><p><span class="star">*</span> ${esc(P.source.note)}</p>
@@ -128,12 +132,15 @@ function route(){
   const h = location.hash.replace(/^#\/?/,"").split("/").filter(Boolean);
   window.scrollTo(0,0);
   if(window.Chiasm) Chiasm.teardown();
+  if(window.Fractal) Fractal.teardown();
   document.body.className = "";
   if(!h.length) home();
   else if(h[0]==="section") section(h[1]);
   else if(h[0]==="poem"){ poem(h[1]); if(h[2]){ const el=document.getElementById("h"+h[2]); if(el) el.scrollIntoView(); } }
   else if(h[0]==="chiasm"){ const s=sectionOf("chiasm"); crumbs([["Home",""],[s.title,"section/"+s.id],["The 70-Fold Chiasm",""]]);
     document.title = "The 70-Fold Chiasm of Revelation · Hyrum W. Hawks"; Chiasm.mount(app, D.chiasm70, h[1]); }
+  else if(h[0]==="septets"){ const s=sectionOf("septets"); crumbs([["Home",""],[s.title,"section/"+s.id],["The Septet of Septets",""]]);
+    document.title = "The Septet of Septets of Revelation · Hyrum W. Hawks"; Fractal.mount(app, D.fractal7, h[1], h[2]); }
   else notFound();
   app.focus({preventScroll:true});
 }
