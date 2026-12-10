@@ -24,6 +24,9 @@ SITE_DATA.catalog = {
           { id: "creation-of-the-children-of-god", title: "The Creation of the Children of God", note: "Alternate Genesis 1:1 to 2:25", route: "poem/creation-of-the-children-of-god" },
           { id: "salvation-of-the-children-of-god", title: "The Salvation of the Children of God", note: "Alternate Genesis 3:1 to 3:9", route: "poem/salvation-of-the-children-of-god" },
           { id: "restoration-in-revelation-12", title: "The Restoration in Revelation 12", note: "JST Revelation 12 · a speculative reading", route: "poem/restoration-in-revelation-12" }
+        ]},
+        { title: "Non-Revelation Hymns", items: [
+          { id: "stop-your-whining", title: "Stop Your Whining", note: "A parody hymn · tune: Count Your Blessings", route: "poem/stop-your-whining" }
         ]}
       ]
     },
